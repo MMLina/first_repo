@@ -1,0 +1,1 @@
+C:\Users\Lina.Lin\AppData\Local\Programs\Python\Python37\python.exe C:\Lina\Git\pythonProject\alert.py
